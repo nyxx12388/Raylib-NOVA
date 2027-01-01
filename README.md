@@ -11,7 +11,7 @@ Create a window using `Raylib.initWindow()`:
 ```javascript
 Raylib.initWindow(800, 600, "My NOVA Application");
 
-while not Raylib.windowShouldClose() {
+while convert.toString(Raylib.windowShouldClose()) == "False" {
     Raylib.beginDrawing();
 
     Raylib.clearBackground(30, 30, 30);
@@ -60,14 +60,7 @@ Raylib.closeWindow();
 
 Returns whether the window should close.
 
-**Returns:** Boolean
-
-**Example:**
-```javascript
-while (not Raylib.windowShouldClose()) {
-    // Application loop
-}
-```
+However, it returns as type `function`, and must be converted to a string to be used.
 
 ---
 
